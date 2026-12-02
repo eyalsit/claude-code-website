@@ -21,7 +21,7 @@ export function Hero() {
           </p>
           <h1 id="hero-title">שירותי מחשוב מתקדמים — עד אליכם לבית או לעסק</h1>
           <p className="mt-5 max-w-xl text-lg">
-            Rom Advanced Services מספקת תמיכה טכנית מלאה, הגעה לבית הלקוח וטיפול בתקשורת מחשבים. פתרונות מהירים, אמינים וללא כאב ראש לעסקים קטנים ולקוחות פרטיים.
+            אופיר פתרונות מחשוב מספקת תמיכה טכנית מלאה, הגעה לבית הלקוח וטיפול בתקשורת מחשבים. פתרונות מהירים, אמינים וללא כאב ראש לעסקים קטנים ולקוחות פרטיים.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             <CtaLink className={btn.primary} event="cta_hero_primary_click">תיאום טכנאי או קבלת הצעה</CtaLink>
@@ -41,7 +41,7 @@ export function Hero() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line shadow-xl ring-4 ring-accent/10">
             <Image
               src="/images/pic2.jpg"
-              alt="טכנאי מחשבים של Rom Advanced Services מעניק תמיכה טכנית מקצועית"
+              alt="טכנאי מחשבים של אופיר פתרונות מחשוב מעניק תמיכה טכנית מקצועית"
               fill
               priority
               sizes="(max-width: 768px) 100vw, 45vw"

@@ -15,7 +15,7 @@ export function Footer() {
     <footer id="footer" className="on-dark bg-navy py-12 pb-24 text-slate-300 md:pb-12">
       <div className="mx-auto grid max-w-[1200px] gap-8 px-6 md:grid-cols-3">
         <div>
-          <p className="text-lg font-extrabold text-white" dir="ltr">Rom Advanced Services</p>
+          <p className="text-lg font-extrabold text-white">אופיר פתרונות מחשוב</p>
           <p className="mt-2">{site.tagline}</p>
           <p className="mt-2" dir="ltr">www.rom-as.com</p>
         </div>
@@ -37,7 +37,7 @@ export function Footer() {
           })}
         </ul>
       </div>
-      <p className="mx-auto mt-8 max-w-[1200px] border-t border-slate-700 px-6 pt-6 text-sm">© {new Date().getFullYear()} Rom Advanced Services. כל הזכויות שמורות.</p>
+      <p className="mx-auto mt-8 max-w-[1200px] border-t border-slate-700 px-6 pt-6 text-sm">© {new Date().getFullYear()} אופיר פתרונות מחשוב. כל הזכויות שמורות.</p>
     </footer>
   );
 }

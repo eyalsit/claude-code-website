@@ -20,7 +20,7 @@ test("document integrity, no console errors", async ({ page }) => {
   expect(errors, errors.join("\n")).toEqual([]);
   await expect(page.locator("html")).toHaveAttribute("lang", "he");
   await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
-  await expect(page).toHaveTitle(/Rom Advanced Services/);
+  await expect(page).toHaveTitle(/אופיר פתרונות מחשוב/);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://www.rom-as.com");
   expect(await page.locator("h1").count()).toBe(1);
 });

@@ -1,4 +1,4 @@
-export const DEFAULT_WA_MESSAGE = "שלום, אשמח לקבל מידע על שירותי המחשוב של Rom Advanced Services";
+export const DEFAULT_WA_MESSAGE = "שלום, אשמח לקבל מידע על שירותי המחשוב של אופיר פתרונות מחשוב";
 
 export function whatsappUrl(phone: string, message: string = DEFAULT_WA_MESSAGE): string {
   const digits = phone.replace(/\D/g, "");

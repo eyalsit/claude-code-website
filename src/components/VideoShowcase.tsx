@@ -43,7 +43,7 @@ export function VideoShowcase() {
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-navy/60" />
       <div className="mx-auto max-w-[1200px] px-6 text-center">
         <h2 id="video-title" className="!text-white">מבט מקרוב על העבודה שלנו</h2>
-        <p className="mx-auto mt-3 max-w-2xl">סדר בתשתיות, דיוק טכני וטיפול יסודי בכל תקלה — כך נראים שירותי המחשוב של Rom Advanced Services בפועל.</p>
+        <p className="mx-auto mt-3 max-w-2xl">סדר בתשתיות, דיוק טכני וטיפול יסודי בכל תקלה — כך נראים שירותי המחשוב של אופיר פתרונות מחשוב בפועל.</p>
         <div ref={revealRef} data-reveal data-revealed={revealed ? "true" : "false"} className="mx-auto mt-10 max-w-4xl md:max-w-[90%] lg:max-w-4xl">
           <div ref={watchRef} className="relative aspect-video overflow-hidden rounded-2xl border border-slate-700 bg-black shadow-2xl">
             <video
@@ -56,7 +56,7 @@ export function VideoShowcase() {
               poster="/images/video-poster.jpg"
               onPlay={() => setPlaying(true)}
               onPause={() => setPlaying(false)}
-              aria-label="סרטון: מבט על העבודה של Rom Advanced Services"
+              aria-label="סרטון: מבט על העבודה של אופיר פתרונות מחשוב"
             >
               <source src="/videos/video.mp4" type="video/mp4" />
             </video>

@@ -7,9 +7,9 @@ import "./globals.css";
 
 const heebo = Heebo({ subsets: ["hebrew", "latin"], weight: ["400", "500", "700", "800"], display: "swap", variable: "--font-heebo" });
 
-const title = "Rom Advanced Services | שירותי מחשוב מלאים לעסקים ואנשים פרטיים";
+const title = "אופיר פתרונות מחשוב | שירותי מחשוב מלאים לעסקים ואנשים פרטיים";
 const description =
-  "שירותי מחשוב מקצועיים של Rom Advanced Services: הגעה לבית הלקוח, תמיכה טכנית מלאה וטיפול בתקשורת מחשבים לעסקים קטנים ולקוחות פרטיים. צרו קשר עכשיו.";
+  "שירותי מחשוב מקצועיים של אופיר פתרונות מחשוב: הגעה לבית הלקוח, תמיכה טכנית מלאה וטיפול בתקשורת מחשבים לעסקים קטנים ולקוחות פרטיים. צרו קשר עכשיו.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rom-as.com"),

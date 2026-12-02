@@ -1,6 +1,6 @@
 // PLACEHOLDER VALUES: replace via env vars (see .env.example) before launch.
 export const site = {
-  name: "Rom Advanced Services",
+  name: "אופיר פתרונות מחשוב",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.rom-as.com",
   tagline: "שירותי מחשוב מלאים לעסקים ואנשים פרטיים",
   phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY ?? "052-519-9519",

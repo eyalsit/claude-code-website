@@ -40,7 +40,7 @@ export async function POST(req: Request) {
     if (!apiKey || !to) throw new Error("email not configured");
     const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
-      from: process.env.CONTACT_FROM_EMAIL ?? "Rom Advanced Services <onboarding@resend.dev>",
+      from: process.env.CONTACT_FROM_EMAIL ?? "אופיר פתרונות מחשוב <onboarding@resend.dev>",
       to,
       subject: `פנייה חדשה מהאתר: ${data.service}`,
       text,

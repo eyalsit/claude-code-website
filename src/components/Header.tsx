@@ -47,8 +47,8 @@ export function Header() {
     <header id="top" className={`sticky top-0 z-50 border-b border-line transition-colors ${scrolled ? "bg-white/80 backdrop-blur-md" : "bg-bg"}`}>
       <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between gap-4 px-6">
         <a href="#top" className="flex items-center gap-2 font-extrabold text-ink">
-          <span aria-hidden="true" className="grid size-9 place-items-center rounded-lg bg-accent text-white">R</span>
-          <span dir="ltr">Rom Advanced Services</span>
+          <span aria-hidden="true" className="grid size-9 place-items-center rounded-lg bg-accent text-white">א</span>
+          <span>אופיר פתרונות מחשוב</span>
         </a>
 
         <nav aria-label="תפריט ראשי" className="hidden items-center gap-6 md:flex">
