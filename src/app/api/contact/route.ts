@@ -36,8 +36,8 @@ export async function POST(req: Request) {
 
   try {
     const apiKey = process.env.RESEND_API_KEY;
-    const to = process.env.CONTACT_TO_EMAIL;
-    if (!apiKey || !to) throw new Error("email not configured");
+    const to = process.env.CONTACT_TO_EMAIL || "sales@rom-as.com";
+    if (!apiKey) throw new Error("email not configured");
     const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
       from: process.env.CONTACT_FROM_EMAIL ?? "אופיר פתרונות מחשוב <onboarding@resend.dev>",
