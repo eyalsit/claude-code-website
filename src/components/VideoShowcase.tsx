@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Play, Pause, Volume2, VolumeX } from "lucide-react";
 import { useInView } from "@/hooks/useInView";
 import { trackEvent } from "@/lib/analytics";
+import ShaderBackground from "./ui/shader-background";
 import { btn } from "./buttonStyles";
 import { CtaLink } from "./ui";
 
@@ -37,7 +38,9 @@ export function VideoShowcase() {
   };
 
   return (
-    <section id="video-showcase" aria-labelledby="video-title" className="on-dark grid-texture bg-navy py-16 text-slate-300 md:py-24">
+    <section id="video-showcase" aria-labelledby="video-title" className="on-dark relative isolate overflow-hidden bg-navy py-16 text-slate-300 md:py-24">
+      <ShaderBackground className="-z-20" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-navy/60" />
       <div className="mx-auto max-w-[1200px] px-6 text-center">
         <h2 id="video-title" className="!text-white">מבט מקרוב על העבודה שלנו</h2>
         <p className="mx-auto mt-3 max-w-2xl">סדר בתשתיות, דיוק טכני וטיפול יסודי בכל תקלה — כך נראים שירותי המחשוב של Rom Advanced Services בפועל.</p>
