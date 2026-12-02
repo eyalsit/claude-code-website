@@ -31,11 +31,11 @@ describe("POST /api/contact", () => {
     expect(send).toHaveBeenCalledOnce();
     expect(send.mock.calls[0][0].text).toContain("דנה כהן");
   });
-  it("defaults recipient to sales@rom-as.com", async () => {
+  it("defaults recipient to eyalsit@gmail.com", async () => {
     delete process.env.CONTACT_TO_EMAIL;
     send.mockResolvedValue({ data: { id: "1" }, error: null });
     await POST(req(valid, "6.6.6.6"));
-    expect(send.mock.calls[0][0].to).toBe("sales@rom-as.com");
+    expect(send.mock.calls[0][0].to).toBe("eyalsit@gmail.com");
   });
   it("500 when provider fails", async () => {
     send.mockResolvedValue({ data: null, error: { message: "boom" } });
