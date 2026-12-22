@@ -1,6 +1,6 @@
-// PLACEHOLDER testimonials: replace with verified client quotes before launch.
+// Real client reviews from https://www.pro.co.il/computer-repair/business-id-9921
 export const testimonials = [
-  { quote: "[דוגמה – להחלפה] המחשב במשרד חזר לעבוד תוך שעה, בלי שנאלצנו לעצור את העבודה.", name: "בעל משרד עו\"ד", tag: "הגעה לבית הלקוח", placeholder: true },
-  { quote: "[דוגמה – להחלפה] הסברים ברורים, בלי ז'רגון, והקבצים שלי נשמרו.", name: "לקוחה פרטית", tag: "תמיכה טכנית מלאה", placeholder: true },
-  { quote: "[דוגמה – להחלפה] ה-Wi-Fi במשרד סוף סוף יציב בכל החדרים.", name: "מנהל קליניקה", tag: "טיפול בתקשורת מחשבים", placeholder: true },
+  { quote: "אדיב, רציני בעבודה, מקצועי ובא לקראת הלקוח. ממליצה מכל הלב!", name: "שושנה, באר שבע", tag: "5 כוכבים ב-Pro" },
+  { quote: "התקלה תוקנה. התקשר אלי ועדכן אותי מתי יגיע לביקור. קיבלתי הסבר מפורט על מהות התקלה. לסיכום טיפול מקצועי.", name: "מוני, מיתר", tag: "5 כוכבים ב-Pro" },
+  { quote: "אופיר נותן שירות מהלב ואני ממליץ בחום.", name: "הרסן, באר שבע", tag: "5 כוכבים ב-Pro" },
 ] as const;
